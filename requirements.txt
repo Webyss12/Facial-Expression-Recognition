@@ -1,0 +1,17 @@
+# Face Expression & Motion Detector — Windows 11
+# Python 3.11.9
+#
+# Install all at once:
+#   pip install -r requirements.txt
+
+# Webcam + image processing
+opencv-python==4.9.0.80
+
+# Facial expression recognition
+deepface==0.0.93
+
+# Required backend for DeepFace on Python 3.11
+tf-keras==2.16.0
+
+# Numerical computing (used throughout)
+numpy==1.26.4
